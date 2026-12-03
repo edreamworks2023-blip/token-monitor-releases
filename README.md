@@ -19,7 +19,7 @@ Token Monitor 是一个本地优先的 DeepSeek、MiniMax 用量监控桌面应�
 - API Key 使用 Windows DPAPI 或 macOS 钥匙串加密。
 - 本地网关只监听 `127.0.0.1`，不上传模型调用内容。
 
-![Token Monitor 悬浮窗](https://token-monitor-2cs.pages.dev/assets/app-widget-demo-v2.png)
+<img src="https://token-monitor-2cs.pages.dev/assets/app-widget-demo-v2.png" alt="Token Monitor 悬浮窗" width="180">
 
 ## 下载
 
