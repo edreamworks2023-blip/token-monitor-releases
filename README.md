@@ -31,7 +31,7 @@ Token Monitor 是一个本地优先的 DeepSeek、MiniMax 用量监控桌面应�
 
 [下载 macOS 11+ Intel x64 DMG](https://github.com/edreamworks2023-blip/token-monitor-releases/releases/download/v1.6.0/Token-Lens-1.6.0-mac-x64.dmg)
 
-macOS 版本目前未签名。首次启动时，请在 Finder 中右键 `Token Lens.app`，选择“打开”，再确认打开。
+macOS 版本目前未签名。首次启动时，请在 Finder 中右键 `Token Monitor.app`，选择“打开”，再确认打开。
 
 ## 本地优先
 
